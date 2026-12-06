@@ -21,8 +21,8 @@ fs.writeFile(
   { flag: "w+", encoding: "utf8" },
   (err) => {
     if (err) {
-      return console.log(err);
+      console.error(err);
+      process.exitCode = 1;
     }
-    return null;
   },
 );
